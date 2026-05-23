@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license = "MIT"
+
+[[mods]]
+modId="mcadmin_bridge"
+version="0.2.0"
+displayName="McAdminBridge"
+description="Forwards server events to the mcadmin dashboard"
+authors="Lexylou"
+
+[[dependencies.mcadmin_bridge]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="SERVER"
+
+[[dependencies.mcadmin_bridge]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="SERVER"
