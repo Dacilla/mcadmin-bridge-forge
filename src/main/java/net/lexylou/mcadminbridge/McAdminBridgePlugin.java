@@ -338,7 +338,6 @@ public class McAdminBridgePlugin {
                     LOGGER.info("Voice poll: uuid={}, conn={}, installed={}", uuid, conn != null, installed);
                     if (installed) {
                         anyVoice = true;
-                        sendVoice("voice_connected", uuid);
                     }
                 } catch (Exception ignored) {}
             }
